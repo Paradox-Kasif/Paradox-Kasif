@@ -15,7 +15,7 @@
 
 I bridge **applied AI engineering, full-stack software development, quantitative business analytics, and visual design** with **8+ years of Tier-1 competitive esports leadership** across VALORANT & CS:GO.
 
-- **Currently:** Serving as **Tech Head** for **GodLike Esports' gaming bootcamp** (Navi Mumbai) and competing on their Tier-1 **VALORANT** roster (`GODL Paradox` — 3rd Place at *VCT 2027: Pacific Kickoff SA Qualifier* & *Predator League 2027: India*).
+- **Currently:** Serving as **Tech Head** for **GodLike Esports' gaming bootcamp** (Navi Mumbai — managing 5 competitive PCs, OBS streaming, VOD pipelines, custom automation tools & hardware troubleshooting) and competing as **Flex** on their Tier-1 **VALORANT** roster (`GODL Paradox` — 3rd Place at *VCT 2027: Pacific Kickoff SA Qualifier* & *Predator League India 2027*).
 - **Building:** Local-first AI media pipelines, full-stack TypeScript/PostgreSQL platforms, real-time broadcast telemetry overlays, and art-directed web experiences.
 - **Credentials:** Dual Master's degrees (**MBA – Business Analytics**, **MCA**) · Microsoft Business Analysis Fundamentals · Preparing for **EC-Council Certified Ethical Hacker (CEH)**.
 
@@ -45,15 +45,15 @@ I bridge **applied AI engineering, full-stack software development, quantitative
 ### Competitive Highlights (VALORANT & CS:GO)
 
 **VALORANT** ([Liquipedia](https://liquipedia.net/valorant/Paradox) · [VLR.gg](https://www.vlr.gg/player/10463/paradox))
-- **1st Place Champion & VCT Ascension Pacific 2024 (A-Tier) Representative** — VALORANT Challengers 2024 South Asia: Split 2 *(Revenant Esports; 3–0 sweep, $20,000)*
-- **2nd Place** — VALORANT Challengers 2025 South Asia: Split 2 *(Reckoning Esports)* · **5th–6th (A-Tier)** — VALORANT Challengers 2023 SA: Split 2 *(Revenant)*
-- **3rd Place** — VCT 2027: Pacific Kickoff – South Asia Qualifier & Predator League India 2027 *(GodLike Esports, Nov 2026)*
-- **3rd / 3rd–4th** — VALORANT Challengers 2024 SA Split 1 Cups 1 & 2 *(Revenant)* · TEC Challenger Series 9 & 10 *(Revenant / Medal)*
-- **National Titles & Awards** — Red Bull Campus Clutch India Champion 2022 *(Team India Captain, São Paulo World Finals)* & 2nd Place 2023 · 1st Place Esportz Premier Series 2022 & TEC Community Cup #2 · 2× HP Omen Campus Quest Champion *(2023, 2025)* · Rookie Player of the Season *(TEC Gauntlet S4)* · 2× Qualifier MVP
+- **GodLike Esports (Flex):** 3rd Place — VCT 2027: Pacific Kickoff – South Asia Qualifier & Predator League India 2027 *(Nov 2026)*
+- **Revenant Esports (Team Captain / IGL, 2 stints):** 1st Place Champion — VALORANT Challengers 2024 SA: Split 2 *(3–0 sweep, $20,000)* & **VCT Ascension Pacific 2024 (A-Tier)** South Asia Representative · 3rd & 3rd–4th VCL 2024 SA Split 1 Cups 1 & 2 · 5th–6th VCL 2023 SA Split 2 *(A-Tier)* · 1st Place Esportz Premier Series 2022 & TEC Community Cup #2
+- **Reckoning Esports (Team Captain / IGL):** 2nd Place — VALORANT Challengers 2025 South Asia: Split 2 *($7,479)*
+- **True Rippers Esports (Team Captain / IGL):** Back-to-back 3rd Place — TEC Gauntlet Seasons 3 & 4 *(Rookie Player of the Season, S4)* · 3rd Place Taiwan Excellence Gaming Cup 2021 & Skyesports Grand Slam · 2× Esportz Premier Series Qualifier MVP
+- **National & Collegiate:** Red Bull Campus Clutch India Champion 2022 *(Team India Captain, São Paulo World Finals)* & 2nd Place 2023 · 2× HP Omen Campus Quest Champion *(2023, 2025)*
 
 **Counter-Strike: Global Offensive** ([Liquipedia](https://liquipedia.net/counterstrike/Paradox_(Indian_player)))
-- **1st Place Champion** — ESL India Premiership: Winter 2020 *($7,223, 2ez Gaming)* · TEC Pro League Season 5 *(2021)* · ROG Showdown Series Summer 2021 & CSGO2ASIA Grassroots Cup #6 *(2022, C0HESION)*
-- **2nd Place Runner-Up** — ESL India Premiership: Fall 2020 *($3,368)* · eXTREMESLAND Festival 2020: South Asia · Taiwan Excellence Gaming Cup 2020 · TEC Pro League Season 4 *(2ez Gaming)*
+- **2ez Gaming / C0HESION (Team Captain — same core roster):** 1st Place Champion — ESL India Premiership: Winter 2020 *($7,223, 2–0 sweep)* · TEC Pro League S5 *(2021)* · ROG Showdown Summer 2021 · CSGO2ASIA Grassroots Cup #6 *(2022)*
+- **Runner-Up Podiums:** 2nd Place — ESL India Premiership: Fall 2020 *($3,368)* · eXTREMESLAND Festival 2020: South Asia · Taiwan Excellence Gaming Cup 2020 · TEC Pro League S4
 
 ---
 
