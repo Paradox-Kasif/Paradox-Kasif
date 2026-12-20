@@ -6,12 +6,14 @@
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Kasif%20Sayyed-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/kasif-sayyed-bb4183180/)
 [![Email](https://img.shields.io/badge/Email-kkasifsayyed%40gmail.com-1E293B?style=flat-square&logo=gmail&logoColor=white)](mailto:kkasifsayyed@gmail.com)
 [![AutoSnip](https://img.shields.io/badge/Flagship%20App-AutoSnip%20v2.4.2-1D4ED8?style=flat-square&logo=vercel&logoColor=white)](https://autosnip.vercel.app)
+[![Liquipedia](https://img.shields.io/badge/Liquipedia-Paradox-0F766E?style=flat-square)](https://liquipedia.net/valorant/Paradox)
+[![VLR.gg](https://img.shields.io/badge/VLR.gg-GODL%20Paradox-DC2626?style=flat-square)](https://www.vlr.gg/player/10463/paradox)
 
 ---
 
 ### About Me
 
-I bridge **applied AI engineering, full-stack software development, quantitative business analytics, and visual design** with **6+ years of Tier-1 competitive esports leadership**.
+I bridge **applied AI engineering, full-stack software development, quantitative business analytics, and visual design** with **8+ years of Tier-1 competitive esports leadership** across VALORANT & CS:GO.
 
 - **Currently:** Serving as **Tech Head** for **GodLike Esports' gaming bootcamp** (Navi Mumbai) and competing on their Tier-1 **VALORANT** roster (`GODL Paradox` — 3rd Place at *VCT 2027: Pacific Kickoff SA Qualifier* & *Predator League 2027: India*).
 - **Building:** Local-first AI media pipelines, full-stack TypeScript/PostgreSQL platforms, real-time broadcast telemetry overlays, and art-directed web experiences.
@@ -40,12 +42,18 @@ I bridge **applied AI engineering, full-stack software development, quantitative
 
 ---
 
-### Competitive Highlights
+### Competitive Highlights (VALORANT & CS:GO)
 
-- **3rd Place** — VCT 2027: Pacific Kickoff – South Asia Qualifier & Predator League 2027: India *(GodLike Esports)*
-- **1st Place Champion & International Representative** — VALORANT Challengers 2024 South Asia: Split 2 *(Revenant Esports)*
-- **India Champion & Team India Captain** — Red Bull Campus Clutch 2022 *(World Finals, São Paulo, Brazil)*
-- **2× Pan-India Champion** — HP Omen Campus Quest *(2023 & 2025)* · **2nd Place** — VALORANT Challengers 2025 SA Split 2 *(Reckoning Esports)*
+**VALORANT** ([Liquipedia](https://liquipedia.net/valorant/Paradox) · [VLR.gg](https://www.vlr.gg/player/10463/paradox))
+- **1st Place Champion & VCT Ascension Pacific 2024 (A-Tier) Representative** — VALORANT Challengers 2024 South Asia: Split 2 *(Revenant Esports; 3–0 sweep, $20,000)*
+- **2nd Place** — VALORANT Challengers 2025 South Asia: Split 2 *(Reckoning Esports)* · **5th–6th (A-Tier)** — VALORANT Challengers 2023 SA: Split 2 *(Revenant)*
+- **3rd Place** — VCT 2027: Pacific Kickoff – South Asia Qualifier & Predator League India 2027 *(GodLike Esports, Nov 2026)*
+- **3rd / 3rd–4th** — VALORANT Challengers 2024 SA Split 1 Cups 1 & 2 *(Revenant)* · TEC Challenger Series 9 & 10 *(Revenant / Medal)*
+- **National Titles & Awards** — Red Bull Campus Clutch India Champion 2022 *(Team India Captain, São Paulo World Finals)* & 2nd Place 2023 · 1st Place Esportz Premier Series 2022 & TEC Community Cup #2 · 2× HP Omen Campus Quest Champion *(2023, 2025)* · Rookie Player of the Season *(TEC Gauntlet S4)* · 2× Qualifier MVP
+
+**Counter-Strike: Global Offensive** ([Liquipedia](https://liquipedia.net/counterstrike/Paradox_(Indian_player)))
+- **1st Place Champion** — ESL India Premiership: Winter 2020 *($7,223, 2ez Gaming)* · TEC Pro League Season 5 *(2021)* · ROG Showdown Series Summer 2021 & CSGO2ASIA Grassroots Cup #6 *(2022, C0HESION)*
+- **2nd Place Runner-Up** — ESL India Premiership: Fall 2020 *($3,368)* · eXTREMESLAND Festival 2020: South Asia · Taiwan Excellence Gaming Cup 2020 · TEC Pro League Season 4 *(2ez Gaming)*
 
 ---
 
