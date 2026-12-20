@@ -3,7 +3,7 @@
 **AI & Full-Stack Software Engineer · Business & Data Analyst · Graphic Designer**  
 `MBA (Business Analytics, 7.97 GPA)` · `MCA (7.38 GPA)` · **Tech Head (Gaming Bootcamp) & Pro VALORANT Athlete @ GodLike Esports** · Mumbai, India
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Kasif%20Sayyed-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/kasif-sayyed-bb4183180/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Kasif%20Sayyed-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/kasif-sayyed/)
 [![Email](https://img.shields.io/badge/Email-kkasifsayyed%40gmail.com-1E293B?style=flat-square&logo=gmail&logoColor=white)](mailto:kkasifsayyed@gmail.com)
 [![AutoSnip](https://img.shields.io/badge/Flagship%20App-AutoSnip%20v2.4.2-1D4ED8?style=flat-square&logo=vercel&logoColor=white)](https://autosnip.vercel.app)
 [![Liquipedia](https://img.shields.io/badge/Liquipedia-Paradox-0F766E?style=flat-square)](https://liquipedia.net/valorant/Paradox)
@@ -58,4 +58,4 @@ I bridge **applied AI engineering, full-stack software development, quantitative
 ---
 
 *Open to impactful opportunities in AI Engineering, Full-Stack Development, Business/Data Analytics, and Technical Operations.*  
-📫 Reach me at **kkasifsayyed@gmail.com** or connect on **[LinkedIn](https://www.linkedin.com/in/kasif-sayyed-bb4183180/)**.
+📫 Reach me at **kkasifsayyed@gmail.com** or connect on **[LinkedIn](https://www.linkedin.com/in/kasif-sayyed/)**.
