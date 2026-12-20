@@ -1,7 +1,7 @@
 # Hi, I'm Kasif Khwaja Sayyed (`Paradox`)
 
 **AI & Full-Stack Software Engineer · Business & Data Analyst · Graphic Designer**  
-`MBA (Business Analytics, 7.97 GPA)` · `MCA` · **Tech Head (Gaming Bootcamp) & Pro VALORANT Athlete @ GodLike Esports** · Mumbai, India
+`MBA (Business Analytics, 7.97 GPA)` · `MCA (7.38 GPA)` · **Tech Head (Gaming Bootcamp) & Pro VALORANT Athlete @ GodLike Esports** · Mumbai, India
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Kasif%20Sayyed-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/kasif-sayyed-bb4183180/)
 [![Email](https://img.shields.io/badge/Email-kkasifsayyed%40gmail.com-1E293B?style=flat-square&logo=gmail&logoColor=white)](mailto:kkasifsayyed@gmail.com)
